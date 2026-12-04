@@ -1,5 +1,7 @@
 # Devis Global
 
+> **Regroupé dans [Roseau Gestion](https://github.com/didail84/gestion-affaires) depuis le 4 décembre 2026.** Les fonctions propres à Devis Global (fournisseurs les plus proches du chantier, prix lissés projetés avec la hausse prévue, comparaison des variantes, prix des lots importés) sont maintenant dans Roseau Gestion 1.4.0. Ce dépôt reste en lecture pour l'historique ; il n'y aura plus de nouvelle version.
+
 Logiciel gratuit de la **suite Chantier** pour faire des **devis multi-activités** (phyto-épuration, bassins, bois, gabions, terrassement…) à l'en-tête de la **Compagnie des Forestiers**.
 
 - **Devis par lots**, saisis à la main, choisis dans vos articles, ou **importés** depuis les autres logiciels (fichier `didail-lot`) ou depuis Excel.

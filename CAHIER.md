@@ -37,6 +37,10 @@ Banc d’essai (`npm test`) : 68 cas du socle + 13 cas de Devis Global (249 cont
 - Vrais devis de Didier pour le banc d’essai.
 - Distances par la route (aujourd’hui à vol d’oiseau).
 
+## Décision
+
+- 2026-12-04 : Devis Global est **regroupé dans Roseau Gestion** (choix de Didier). Plus de nouvelle version ici.
+
 ## Historique
 
 - **1.0.0** (2026-12-04) : première version complète.
