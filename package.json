@@ -1,0 +1,101 @@
+{
+  "name": "devis-global",
+  "productName": "Devis Global",
+  "version": "1.0.0",
+  "description": "Devis multi-activités (phyto-épuration, bassins, bois, gabions…) à l'en-tête de la Compagnie des Forestiers : fournisseurs, prix lissés, variantes, rentabilité.",
+  "author": {
+    "name": "Didier Beltran"
+  },
+  "license": "MIT",
+  "main": "main.js",
+  "private": true,
+  "homepage": "https://github.com/didail84/devis-global",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/didail84/devis-global.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/banc-socle.js && electron . --banc-essai --no-sandbox",
+    "test:socle": "node tests/banc-socle.js",
+    "dist": "electron-builder --publish never",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:linux": "electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "electron": "43.7.11",
+    "electron-builder": "26.17.0"
+  },
+  "desktop": {
+    "host": "devis-global",
+    "repo": "didail84/devis-global",
+    "background": "#F4F6F3"
+  },
+  "build": {
+    "appId": "io.github.didail84.devisglobal",
+    "productName": "Devis Global",
+    "artifactName": "DevisGlobal-${version}-${os}-${arch}.${ext}",
+    "files": [
+      "main.js",
+      "preload.js",
+      "socle-main.js",
+      "package.json",
+      "app/**",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.productivity",
+      "identity": "-",
+      "minimumSystemVersion": "12.0",
+      "icon": "build/icon.png"
+    },
+    "dmg": {
+      "title": "Devis Global ${version}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Devis Global",
+      "installerLanguages": [
+        "fr_FR"
+      ],
+      "language": "1036"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Office",
+      "icon": "build/icon.png"
+    },
+    "publish": null
+  }
+}
