@@ -43,4 +43,5 @@ Banc d’essai (`npm test`) : 68 cas du socle + 13 cas de Devis Global (249 cont
 
 ## Historique
 
+- 2026-12-09 — **1.0.1** : série de tests commune (socle 3.1) ; Socle commun mis à jour en 3.0 (Carrefour, réglages communs, liens entre logiciels)
 - **1.0.0** (2026-12-04) : première version complète.

@@ -1,5 +1,8 @@
 /* Journal des versions de Devis Global (le plus récent en premier) */
 window.QUALITE_JOURNAL = [
+  {version: '1.0.1', date: '2026-12-09', lignes: [
+    "Socle commun mis à jour en 3.0 (Carrefour, réglages communs, liens entre logiciels)."
+  ]},
   {version: '1.0.0', date: '2026-12-04', lignes: [
     'Première version : devis multi-activités par lots, lots importés depuis les autres logiciels (fichier JSON « didail-lot ») ou depuis Excel (CSV).',
     'Calcul complet : coût de revient (fournitures + chute + main-d’œuvre + frais), coefficient ou prix imposé, remise, TVA par taux (5,5 / 10 / 20 %), acompte, montant en lettres.',

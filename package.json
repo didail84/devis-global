@@ -1,7 +1,7 @@
 {
   "name": "devis-global",
   "productName": "Devis Global",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Devis multi-activités (phyto-épuration, bassins, bois, gabions…) à l'en-tête de la Compagnie des Forestiers : fournisseurs, prix lissés, variantes, rentabilité.",
   "author": {
     "name": "Didier Beltran"
@@ -21,7 +21,12 @@
     "dist": "electron-builder --publish never",
     "dist:win": "electron-builder --win --publish never",
     "dist:mac": "electron-builder --mac --publish never",
-    "dist:linux": "electron-builder --linux --publish never"
+    "dist:linux": "electron-builder --linux --publish never",
+    "test:serie": "node tests/serie.js",
+    "test:complet": "node tests/serie.js --complet",
+    "test:commun": "node tests/serie-commune.js",
+    "test:securite": "node tests/securite.js",
+    "test:du-test": "node tests/test-du-test.js"
   },
   "devDependencies": {
     "electron": "43.7.11",
