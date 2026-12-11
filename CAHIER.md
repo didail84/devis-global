@@ -45,3 +45,6 @@ Banc d’essai (`npm test`) : 68 cas du socle + 13 cas de Devis Global (249 cont
 
 - 2026-12-09 — **1.0.1** : série de tests commune (socle 3.1) ; Socle commun mis à jour en 3.0 (Carrefour, réglages communs, liens entre logiciels)
 - **1.0.0** (2026-12-04) : première version complète.
+
+## Propriété (2026-12-11)
+- Mention « © DIDIER BELTRAN — Toute reproduction et modification du logiciel est interdite. » en bas de la fenêtre (barre d'état) et dans « À propos » — socle 3.2.0 pour les logiciels JavaScript, étiquette permanente de la barre d'état pour les logiciels Python. Licence : tous droits réservés (fichier `LICENSE`, `"license": "UNLICENSED"`), validé par Didier le 11/12/2026.
